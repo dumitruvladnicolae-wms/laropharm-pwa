@@ -1,5 +1,5 @@
 const DEFAULT_API_URL = "https://script.google.com/macros/s/AKfycbwRQoN6ZhnT_EgHimLQ-W5djsP6KY3qvvFdzjVDKWkC5mf44JPVssvrX06nzu2qgaJy/exec";
-const DEFAULT_API_KEY = "VLAD_PWA_KEY_2026_02_10__CHANGE_ME";
+const DEFAULT_API_KEY = "DUMITRUVLADNICOLAE1988";
 
 const $ = (id) => document.getElementById(id);
 
