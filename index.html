@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laropharm – Stoc (Read-only)</title>
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <h2>Laropharm – Panou (Read-only)</h2>
+
+  <div style="margin:12px 0; padding:12px; border:1px solid #ddd;">
+    <div>
+      <label>API URL (exec):</label><br/>
+      <input id="apiUrl" style="width:100%" />
+    </div>
+    <div style="margin-top:8px;">
+      <label>API Key:</label><br/>
+      <input id="apiKey" style="width:100%" />
+    </div>
+    <button id="saveBtn" style="margin-top:8px;">Salvează</button>
+  </div>
+
+  <div style="display:flex; gap:8px; margin:10px 0;">
+    <button data-tab="dash">Dashboard</button>
+    <button data-tab="stock">Stoc</button>
+    <button data-tab="product">Fișă produs/lot</button>
+  </div>
+
+  <div id="view"></div>
+
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js");
+  </script>
+</body>
+</html>
